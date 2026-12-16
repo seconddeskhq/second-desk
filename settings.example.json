@@ -1,0 +1,15 @@
+{
+  "_comment": "Optional guardrails. Copy the permissions block into .claude/settings.json (this project) or ~/.claude/settings.json (everywhere). 'ask' makes Claude Code stop and ask you before these tools run, even in auto modes. Tool names vary by connector; run /permissions to see yours and adjust the patterns.",
+  "permissions": {
+    "ask": [
+      "mcp__*__send_email",
+      "mcp__*__send_message",
+      "mcp__*__send_imessage",
+      "mcp__*__create_event",
+      "mcp__*__meeting_create",
+      "mcp__*__update_records*",
+      "mcp__*__create_records*",
+      "mcp__*__delete_*"
+    ]
+  }
+}
