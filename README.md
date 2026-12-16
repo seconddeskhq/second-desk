@@ -42,7 +42,7 @@ web, files, data ───────► research ─┼─► chief-of-staff �
 ## Why this exists
 I'm not an engineer. I run operations, grants and reporting at a civic nonprofit, and I built this in Claude Code to handle the admin side of that job. It ships with a demo company so you can try it before pointing it at your own work. Take it, change it, make it yours.
 
-Built by [Ali Hayat Lakhani](https://seconddeskhq.github.io/#people). More at [seconddeskhq.github.io](https://seconddeskhq.github.io).
+Built by [Ali Lakhani](https://www.linkedin.com/in/alihayatlakhani/). More at [seconddeskhq.github.io](https://seconddeskhq.github.io).
 
 ## License
 MIT. Free to use, change and share. See `LICENSE`.
